@@ -12,5 +12,6 @@
 		"LIGHTGRAY",
 		"raylib",
 		"RAYWHITE"
-	]
+	],
+	"makefile.configureOnOpen": false
 }
